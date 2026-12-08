@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0e0d0b;
+    color: #f2e9d8;
+}
+
+h1, h2, h3,
+.header__logo {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 2px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #c9a227;
+    color: #0e0d0b;
+    padding: 14px 32px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.button:hover {
+    background-color: #e0b93a;
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(14, 13, 11, 0.9);
+    padding: 16px 0;
+    z-index: 10;
+}
+
+.header__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo {
+    color: #c9a227;
+    font-size: 28px;
+}
+
+.header__menu {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+.header__menu a {
+    color: #f2e9d8;
+    text-decoration: none;
+}
+
+.header__menu a:hover {
+    color: #c9a227;
+}
+
+/* Hero */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(14, 13, 11, 0.6), #0e0d0b),
+        repeating-linear-gradient(90deg, #1c1a16 0 40px, #26231d 40px 80px);
+    text-align: center;
+}
+
+.hero__content {
+    max-width: 720px;
+}
+
+.hero__tag {
+    display: inline-block;
+    border: 1px solid #c9a227;
+    color: #c9a227;
+    padding: 4px 12px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.hero__title {
+    font-size: 120px;
+    line-height: 1;
+    color: #c9a227;
+}
+
+.hero__text {
+    font-size: 18px;
+    margin: 24px 0 32px;
+    line-height: 1.6;
+}
+
+/* Seções */
+.section {
+    padding: 80px 0;
+}
+
+.section--dark {
+    background-color: #1a1814;
+}
+
+.section__title {
+    font-size: 48px;
+    color: #c9a227;
+    margin-bottom: 32px;
+}
+
+.sinopse p {
+    line-height: 1.7;
+    margin-bottom: 16px;
+    max-width: 800px;
+}
+
+.sinopse__dados {
+    list-style: none;
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+}
+
+/* Abas */
+.tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.tabs__button {
+    background: none;
+    border: 1px solid #c9a227;
+    color: #f2e9d8;
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.tabs__button--active {
+    background-color: #c9a227;
+    color: #0e0d0b;
+}
+
+.tabs__content {
+    display: none;
+    max-width: 700px;
+}
+
+.tabs__content--active {
+    display: block;
+}
+
+.tabs__content h3 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.tabs__content p {
+    line-height: 1.7;
+}
+
+/* Onde assistir */
+.opcoes {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.opcoes__item {
+    border: 1px solid #3a352b;
+    padding: 24px;
+    border-radius: 8px;
+}
+
+.opcoes__item h3 {
+    font-size: 26px;
+    color: #c9a227;
+    margin-bottom: 8px;
+}
+
+/* FAQ */
+.faq__item {
+    border-bottom: 1px solid #3a352b;
+}
+
+.faq__question {
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    color: #f2e9d8;
+    font-family: inherit;
+    font-size: 18px;
+    padding: 20px 0;
+    cursor: pointer;
+}
+
+.faq__question::after {
+    content: '+';
+    float: right;
+    color: #c9a227;
+}
+
+.faq__item--open .faq__question::after {
+    content: '-';
+}
+
+.faq__answer {
+    display: none;
+    padding-bottom: 20px;
+    line-height: 1.6;
+}
+
+.faq__item--open .faq__answer {
+    display: block;
+}
+
+/* Rodapé */
+.footer {
+    text-align: center;
+    padding: 32px 16px;
+    font-size: 14px;
+    color: #a89f8c;
+}
+
+/* Responsivo */
+@media (max-width: 767px) {
+    .header__content {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header__menu {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .hero__title {
+        font-size: 72px;
+    }
+
+    .opcoes,
+    .sinopse__dados {
+        grid-template-columns: 1fr;
+    }
+}
