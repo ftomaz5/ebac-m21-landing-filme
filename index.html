@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metropolis (1927) - O clássico de Fritz Lang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__content">
+            <span class="header__logo">METROPOLIS</span>
+            <nav>
+                <ul class="header__menu">
+                    <li><a href="#sinopse">Sinopse</a></li>
+                    <li><a href="#personagens">Personagens</a></li>
+                    <li><a href="#assistir">Onde assistir</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero__content">
+            <span class="hero__tag">Clássico de 1927</span>
+            <h1 class="hero__title">Metropolis</h1>
+            <p class="hero__text">A ficção científica de Fritz Lang que imaginou a cidade do futuro, as máquinas e a divisão entre quem pensa e quem trabalha.</p>
+            <a href="#assistir" class="button">Saiba onde assistir</a>
+        </div>
+    </section>
+
+    <section id="sinopse" class="section">
+        <div class="container sinopse">
+            <h2 class="section__title">Sinopse</h2>
+            <p>Em uma cidade futurista, a elite vive em jardins no alto dos arranha-céus enquanto os operários trabalham no subsolo, presos ao ritmo das máquinas.</p>
+            <p>Freder, filho do dono da cidade, descobre esse mundo escondido e se aproxima de Maria, que prega a união entre as duas classes. O inventor Rotwang cria um robô com a aparência de Maria, e a cidade entra em colapso.</p>
+            <ul class="sinopse__dados">
+                <li><strong>Direção:</strong> Fritz Lang</li>
+                <li><strong>Ano:</strong> 1927</li>
+                <li><strong>País:</strong> Alemanha</li>
+                <li><strong>Gênero:</strong> Ficção científica, filme mudo</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="personagens" class="section section--dark">
+        <div class="container">
+            <h2 class="section__title">Personagens</h2>
+            <div class="tabs">
+                <button class="tabs__button tabs__button--active" data-tab="freder">Freder</button>
+                <button class="tabs__button" data-tab="maria">Maria</button>
+                <button class="tabs__button" data-tab="rotwang">Rotwang</button>
+                <button class="tabs__button" data-tab="joh">Joh Fredersen</button>
+            </div>
+            <div class="tabs__content tabs__content--active" id="freder">
+                <h3>Freder</h3>
+                <p>Filho do dono de Metropolis. Vive no luxo até descobrir como os operários trabalham no subsolo e decide mudar a cidade.</p>
+            </div>
+            <div class="tabs__content" id="maria">
+                <h3>Maria</h3>
+                <p>Jovem que reúne os trabalhadores e pede paciência e união. Defende que o coração deve ser o mediador entre a mente e as mãos.</p>
+            </div>
+            <div class="tabs__content" id="rotwang">
+                <h3>Rotwang</h3>
+                <p>Inventor brilhante e obcecado. Cria o robô que assume a aparência de Maria para enganar os operários.</p>
+            </div>
+            <div class="tabs__content" id="joh">
+                <h3>Joh Fredersen</h3>
+                <p>O governante da cidade. Frio e calculista, usa o robô para controlar os trabalhadores, sem medir as consequências.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="assistir" class="section">
+        <div class="container">
+            <h2 class="section__title">Onde assistir</h2>
+            <ul class="opcoes">
+                <li class="opcoes__item">
+                    <h3>Versão restaurada</h3>
+                    <p>A versão de 2010 recuperou cenas que ficaram perdidas por mais de 80 anos.</p>
+                </li>
+                <li class="opcoes__item">
+                    <h3>Cinemas e mostras</h3>
+                    <p>O filme volta com frequência em mostras de cinema clássico, muitas vezes com trilha tocada ao vivo.</p>
+                </li>
+                <li class="opcoes__item">
+                    <h3>Acervos digitais</h3>
+                    <p>Por estar em domínio público em vários países, é encontrado em acervos e cinematecas online.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="faq" class="section section--dark">
+        <div class="container">
+            <h2 class="section__title">Perguntas frequentes</h2>
+            <div class="faq">
+                <div class="faq__item">
+                    <button class="faq__question">O filme tem falas?</button>
+                    <div class="faq__answer">
+                        <p>Não. Metropolis é um filme mudo, com cartelas de texto e trilha sonora orquestral.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">Quanto tempo dura?</button>
+                    <div class="faq__answer">
+                        <p>A versão restaurada tem cerca de 2 horas e 30 minutos.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">Por que ele é tão importante?</button>
+                    <div class="faq__answer">
+                        <p>Foi um dos primeiros longas de ficção científica e influenciou o visual de muitos filmes de cidades futuristas e robôs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Landing page criada para o exercício do módulo 21 - EBAC | Flávio Tomaz</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
